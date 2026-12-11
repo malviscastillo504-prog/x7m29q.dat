@@ -1,0 +1,131 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yGQGDoi.png" group-title="Deportes",Movistar Deportes
+http://190.108.83.69:8000/play/a07o/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yGQGDoi.png" group-title="Deportes",Movistar Deportes [Opc.2]
+http://157.100.9.51:8000/play/a22s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yGQGDoi.png" group-title="Deportes",Movistar Deportes [Opc.3]
+http://205.235.6.29:8000/play/a0zd/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yGQGDoi.png" group-title="Deportes",Movistar Deportes [Opc.4]
+http://186.33.57.100:8000/play/a2m7/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yGQGDoi.png" group-title="Deportes",Movistar Deportes [Opc.5]
+http://38.199.5.160:8000/play/a0c9/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yGQGDoi.png" group-title="Deportes",Movistar Deportes [Opc.6]
+http://38.56.111.14:8000/play/a02y/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yGQGDoi.png" group-title="Deportes",Movistar Deportes [Opc.7]
+http://38.210.105.10:8000/play/a0j7/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yGQGDoi.png" group-title="Deportes",Movistar Deportes [Opc.8]
+http://45.186.254.75:8000/play/a0es/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yGQGDoi.png" group-title="Deportes",Movistar Deportes [Opc.9]
+http://45.5.57.132:8000/play/a08b/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sky_Sport_1_DE_Logo_2020.svg/960px-Sky_Sport_1_DE_Logo_2020.svg.png" group-title="Deportes",Sky Sports LaLiga
+http://190.61.101.11:7050/play/a04g/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sky_Sport_1_DE_Logo_2020.svg/960px-Sky_Sport_1_DE_Logo_2020.svg.png" group-title="Deportes",Sky Sports LaLiga [Opc.2]
+http://45.5.118.152:8000/play/a08f/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sky_Sport_1_DE_Logo_2020.svg/960px-Sky_Sport_1_DE_Logo_2020.svg.png" group-title="Deportes",Sky Sports LaLiga [Opc.3]
+http://181.119.177.253:8000/play/a0dz/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sky_Sport_1_DE_Logo_2020.svg/960px-Sky_Sport_1_DE_Logo_2020.svg.png" group-title="Deportes",Sky Sports LaLiga [Opc.4]
+http://186.33.1.71:8000/play/a03u/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sky_Sport_1_DE_Logo_2020.svg/960px-Sky_Sport_1_DE_Logo_2020.svg.png" group-title="Deportes",Sky Sports LaLiga [Opc.5]
+http://186.148.184.22:8000/play/a0i6/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Deportes",DSports [Opc. 1]
+http://190.117.20.37:8000/play/a08d/index.m3u
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Deportes",DSports [Opc. 2]
+http://181.224.255.210:8001/play/a0s8/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Deportes",DSports [Opc. 3]
+http://45.186.254.75:8000/play/a0en/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Deportes",DSports 2
+http://201.240.104.137:8000/play/dtv2/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Deportes",DSports +
+http://201.240.104.137:8000/play/dtvmas/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Deportes",TUDN [Opc.1]
+http://181.119.177.253:8000/play/a0ds/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Deportes",TUDN [Opc.2]
+http://186.33.1.71:8000/play/a0bx/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vHXxNfTY/telemundo-deportes-ahora-horizontal-33e33301.png" group-title="Deportes",Telemundo Deportes Ahora (Internacional) [1080p]
+https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-stitched/6a4c908e-7980-4fcb-93e3-584472a5f9a3/4.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vHXxNfTY/telemundo-deportes-ahora-horizontal-33e33301.png" group-title="Deportes",Telemundo Deportes Ahora (Internacional) [720p]
+https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-stitched/6a4c908e-7980-4fcb-93e3-584472a5f9a3/3.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vHXxNfTY/telemundo-deportes-ahora-horizontal-33e33301.png" group-title="Deportes",Telemundo Deportes Ahora (Internacional)
+https://d1rqgw5gocwo9i.cloudfront.net/10009/99951459/hls/master.m3u8?ads.xumo_channelId=99951459
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN HD
+http://190.61.101.11:7050/play/a09k/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Deportes",ESPN 2 HD
+http://190.61.101.11:7050/play/a05c/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Deportes",ESPN 4 HD
+http://190.61.101.11:7050/play/a08p/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN 5 HD
+http://190.61.101.11:7050/play/a06j/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN 6 HD
+http://190.61.101.11:7050/play/a05e/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Deportes",ESPN Premium [Opc.1]
+http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN (Perú)
+http://181.224.255.210:8001/play/a0sa/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN 7
+http://205.235.6.29:8000/play/a0zv/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN SD (Opc.2)
+http://181.119.177.253:8000/play/a0ck/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Deportes",ESPN 2 (Opc.2)
+http://181.119.177.253:8000/play/a0cl/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Deportes",ESPN 4 HD (Opc.2)
+http://200.59.191.177:8000/play/a0pz/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN 5 SD (Opc.2)
+http://181.119.177.253:8000/play/a04y/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN 6 (Opc.2)
+http://186.148.196.100:8000/play/a02q
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN 7 (Opc.2)
+http://200.59.191.177:8000/play/a0p2/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN CO (Opc.2)
+http://181.79.87.130:8000/play/a02i/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Deportes",ESPN Premium HD (Opc.2)
+http://181.119.84.106:8000/play/a0qw/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN HD - (Opc.3)
+http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Deportes",ESPN2 HD - (Opc.3)
+http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Deportes",ESPN4 HD - (Opc.3)
+http://181.224.255.210:8001/play/a0og/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN5 HD - (Opc.3)
+http://181.224.255.210:8001/play/a0pr/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN6 HD - (Opc.3)
+http://181.224.255.210:8001/play/a0eq/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN7 HD - (Opc.3)
+http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
+#EXTINF:-1 tvg-id="Espn.ar" tvg-name="ESPN 1" tvg-logo="http://imgfz.com/i/ucXZUDx.png" group-title="Deportes" tvg-group="Deportes",ESPN 1 sur
+http://fivetv.org:25461/play/M90vjxdRJ5mdJnn5rByKqj597XNUAp9_lSUDcm2yLCG7CW6iXIpIpRQ3D_wC7R14/ts
+#EXTINF:-1 tvg-id="Espn3.ar" tvg-name="ESPN 3" tvg-logo="http://imgfz.com/i/NQVX6rZ.png" group-title="Deportes" tvg-group="Deportes",ESPN 3 sur
+http://fivetv.org:25461/play/M90vjxdRJ5mdJnn5rByKqj597XNUAp9_lSUDcm2yLCGh1i7c1rxKWCTeqt-5t3Lo/ts
+#EXTINF:-1 tvg-id="ESPN Deportes.us" tvg-name="ESPN DEPORTES" tvg-logo="http://imgfz.com/i/mjDds5l.png" group-title="Deportes" tvg-group="Deportes",ESPN DEPORTES 1
+http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/782340.m3u8
+#EXTINF:-1 tvg-id="ESPN Deportes.us" tvg-name="ESPN DEPORTES" tvg-logo="http://imgfz.com/i/mjDds5l.png" group-title="Deportes" tvg-group="Deportes",ESPN DEPORTES 2
+http://wkdmctv4u2.net/john/franklin/286636
+#EXTINF:-1 tvg-id="MovistarLigaDeCampeones2.es" tvg-name="LIGA DE CAMPEONES 2 M" tvg-logo="http://imgfz.com/i/Y1ltIru.jpeg" group-title="Deportes" tvg-group="Deportes",LIGA DE CAMPEONES 2
+http://capitan.salami.dtwscesp1.top:8080/es8401756727989316/b6d1c2cb36a4/76335
+#EXTINF:-1 tvg-id="SKY SPORTS LA LIGA PM" tvg-name="SKY SPORTS LA LIGA PM" tvg-logo="http://imgfz.com/i/agdLjT4.png" group-title="Deportes" tvg-group="Deportes",SKY SPORTS LA LIGA PM
+http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/1033483.m3u8
+#EXTINF:-1 tvg-id="DAZNLALIGA.es" tvg-name="DAZN LA LIGA" tvg-logo="http://imgfz.com/i/Y1ltIru.jpeg" group-title="Deportes" tvg-group="Deportes",DAZN LA LIGA
+http://capitan.salami.dtwscesp1.top:8080/es8401756727989316/b6d1c2cb36a4/76307
+#EXTINF:-1 tvg-id="DAZN1.es" tvg-name="DAZN 1" tvg-logo="http://imgfz.com/i/Y1ltIru.jpeg" group-title="Deportes" tvg-group="Deportes",DAZN 1
+http://capitan.salami.dtwscesp1.top:8080/es8401756727989316/b6d1c2cb36a4/76443
+#EXTINF:-1 tvg-id="DAZN2.es" tvg-name="DAZN 2" tvg-logo="http://imgfz.com/i/Y1ltIru.jpeg" group-title="Deportes" tvg-group="Deportes",DAZN 2
+http://capitan.salami.dtwscesp1.top:8080/es8401756727989316/b6d1c2cb36a4/76446
+#EXTINF:-1 tvg-id="MovistarLaLigaTV.es" tvg-name="M+ La Liga TV" tvg-logo="https://i.ibb.co/Q7d6hqjR/laligatv-por-movistar-plus-logo-png-seeklogo-490011.png" group-title="Deportes" tvg-group="Deportes",LA LIGA TV M+
+http://zeetoit.com:8080/BjuygAZJZJZHJbsnzns/r8tEQuk8pBmonoW/179937
+#EXTINF:-1 tvg-id="TUDN.us" tvg-name="TUDN" tvg-logo="http://imgfz.com/i/9VImknQ.jpeg" group-title="Deportes" tvg-group="Deportes",TUDN
+http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/758158.m3u8
+#EXTINF:-1 tvg-name="LALIGA HD" group-title="Deportes",LALIGA HD PPV
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/7416
+#EXTINF:-1 tvg-name="TNT Sports Premium HD" group-title="Deportes",TNT Sports Premium HD
+http://45.188.229.33:8000/play/a137/index.m3u8
+#EXTINF:-1 tvg-name="DSports HD" group-title="Deportes",DSports HD
+http://45.188.229.33:8000/play/a1iw/index.m3u8
+#EXTINF:-1 tvg-name="DSports 2 HD" group-title="Deportes",DSports 2 HD
+http://45.188.229.33:8000/play/a1ix/index.m3u8
+#EXTINF:-1 tvg-id="FoxSports" tvg-name="Fox Sports" group-title="Deportes",Fox Sports
+http://45.188.229.33:8000/play/a1cp/index.m3u8
+#EXTINF:-1 tvg-id="FoxSports2" tvg-name="Fox Sports 2" group-title="Deportes",Fox Sports 2 Opcion 1
+http://45.188.229.33:8000/play/a1ae/index.m3u8
+#EXTINF:-1 tvg-id="FoxSports2" tvg-name="Fox Sports 2 HD" group-title="Deportes",Fox Sports 2 HD
+http://45.188.229.33:8000/play/a1b1/index.m3u8
+#EXTINF:-1 tvg-id="FoxSports" tvg-name="Fox Sports HD" group-title="Deportes",Fox Sports HD
+http://45.188.229.33:8000/play/a1dh/index.m3u8
