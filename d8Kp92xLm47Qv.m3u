@@ -172,21 +172,20 @@ http://79.143.17.114:25461/get/R0Zqtv9itsMaWNAbOgOyvk1tKzMrRGNRRGk2aThhY3pYYitUN
 #EXTINF:-1 tvg-group="Deportes 2" group-title="Deportes 2",TLC 5
 http://live.btv.mx:9000/hls/budtvline/8Y3ymUpJESps/LwaMxg-C4kHkMkAoMePzyGV2UmlKQU84Y3pReUZwQ0JaWmYyV3ZEdk5xNkwwbklrVlNyUXV0bzFYc21wOWxlQXFsSFd1MEZiTzQzbmFHSHI.m3u8
 
-# ===== PANAMÁ =====
 #EXTINF:-1 tvg-name="Canal 1" tvg-group="Panamá" group-title="Panamá",Canal 1
 http://181.78.121.15:8000/play/a001/index.m3u8
-#EXTINF:-1 tvg-name="Canal 6" tvg-group="Panamá" group-title="Panamá",Canal 6
-https://movil.ejeserver.com/live/nextv.m3u8
+
 #EXTINF:-1 tvg-name="Canal 2" tvg-group="Panamá" group-title="Panamá",Canal 2
 http://181.78.121.15:8000/play/a00k/index.m3u8
-#EXTINF:-1 tvg-name="Canal 4" tvg-group="Panamá" group-title="Panamá",Canal 4
-https://xui.ixtchel.site/rstvq/5uAtKcpah5/128.m3u8
+
 #EXTINF:-1 tvg-name="Canal 3" tvg-group="Panamá" group-title="Panamá",Canal 3
 http://181.78.121.15:8000/play/a00i/index.m3u8
+
+#EXTINF:-1 tvg-name="Canal 4" tvg-group="Panamá" group-title="Panamá",Canal 4
+https://xui.ixtchel.site/rstvq/5uAtKcpah5/128.m3u8
+
 #EXTINF:-1 tvg-name="Canal 5" tvg-group="Panamá" group-title="Panamá",Canal 5
 https://mitv.getstreamhosting.com:1936/live/live/source/index.m3u8?s=4e9a4e32d464078949a709ef
 
-
-
-#EXTINF:-1,canal 4
-https://xui.ixtchel.site/rstvq/5uAtKcpah5/128.m3u8
+#EXTINF:-1 tvg-name="Canal 6" tvg-group="Panamá" group-title="Panamá",Canal 6
+https://movil.ejeserver.com/live/nextv.m3u8
