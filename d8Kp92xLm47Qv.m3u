@@ -177,31 +177,31 @@ https://mitv.getstreamhosting.com:1936/live/live/source/index.m3u8?s=4e9a4e32d46
 https://movil.ejeserver.com/live/nextv.m3u8
 
 # ===== PELÍCULAS Y SERIES =====
-#EXTINF:-1 tvg-name="Cinemax Channel" group-title="Películas y series",Cinemax Channel
+#EXTINF:-1 tvg-name="Cinemax Channel" tvg-group="Películas y series" group-title="Películas y series",Cinemax Channel
 http://181.225.96.100:8000/play/a05p/index.m3u8
-#EXTINF:-1 tvg-name="Cine Canal Channel" group-title="Películas y series",Cine Canal Channel
+#EXTINF:-1 tvg-name="Cine Canal Channel" tvg-group="Películas y series" group-title="Películas y series",Cine Canal Channel
 http://181.225.96.99:8000/play/a06y/index.m3u8
-#EXTINF:-1 tvg-name="Warner Channel" group-title="Películas y series",Warner Channel
+#EXTINF:-1 tvg-name="Warner Channel" tvg-group="Películas y series" group-title="Películas y series",Warner Channel
 http://181.225.96.99:8000/play/a071/index.m3u8
-#EXTINF:-1 tvg-name="Stark Channel" group-title="Películas y series",Stark Channel
+#EXTINF:-1 tvg-name="Stark Channel" tvg-group="Películas y series" group-title="Películas y series",Stark Channel
 http://181.225.96.100:8000/play/a077/index.m3u8
-#EXTINF:-1 tvg-name="FX Channel" group-title="Películas y series",FX Channel
+#EXTINF:-1 tvg-name="FX Channel" tvg-group="Películas y series" group-title="Películas y series",FX Channel
 http://181.225.96.99:8000/play/a076/index.m3u8
-#EXTINF:-1 tvg-name="Space Channel" group-title="Películas y series",Space Channel
+#EXTINF:-1 tvg-name="Space Channel" tvg-group="Películas y series" group-title="Películas y series",Space Channel
 http://181.225.96.99:8000/play/a074/index.m3u8
-#EXTINF:-1 tvg-name="Sony Channel" group-title="Películas y series",Sony Channel
+#EXTINF:-1 tvg-name="Sony Channel" tvg-group="Películas y series" group-title="Películas y series",Sony Channel
 http://181.225.96.99:8000/play/a070/index.m3u8
-#EXTINF:-1 tvg-name="TNT Channel" group-title="Películas y series",TNT Channel
+#EXTINF:-1 tvg-name="TNT Channel" tvg-group="Películas y series" group-title="Películas y series",TNT Channel
 http://181.225.96.99:8000/play/a06x/index.m3u8
-#EXTINF:-1 tvg-name="TNT Series" group-title="Películas y series",TNT Series
+#EXTINF:-1 tvg-name="TNT Series" tvg-group="Películas y series" group-title="Películas y series",TNT Series
 http://181.225.96.99:8000/play/a06c/index.m3u8
-#EXTINF:-1 tvg-name="Universal" group-title="Películas y series",Universal
+#EXTINF:-1 tvg-name="Universal" tvg-group="Películas y series" group-title="Películas y series",Universal
 http://181.225.96.99:8000/play/a066/index.m3u8
-#EXTINF:-1 tvg-name="Universal 2" group-title="Películas y series",Universal 2
+#EXTINF:-1 tvg-name="Universal 2" tvg-group="Películas y series" group-title="Películas y series",Universal 2
 http://181.225.96.99:8000/play/a07a/index.m3u8
-#EXTINF:-1 tvg-name="Studio Universal" group-title="Películas y series",Studio Universal
+#EXTINF:-1 tvg-name="Studio Universal" tvg-group="Películas y series" group-title="Películas y series",Studio Universal
 http://181.225.96.100:8000/play/a07a/index.m3u8
-#EXTINF:-1 tvg-name="Golden" group-title="Películas y series",Golden
+#EXTINF:-1 tvg-name="Golden" tvg-group="Películas y series" group-title="Películas y series",Golden
 http://181.225.96.99:8000/play/a07g/index.m3u8
-#EXTINF:-1 tvg-name="Golden 2" group-title="Películas y series",Golden 2
+#EXTINF:-1 tvg-name="Golden 2" tvg-group="Películas y series" group-title="Películas y series",Golden 2
 http://181.225.96.99:8000/play/a07m/index.m3u8
