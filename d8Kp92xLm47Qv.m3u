@@ -163,17 +163,17 @@ http://new.strp.pro:8080/live/958951059/6soglabra/3444.m3u8
 http://netmaxtv.xyz/live/dalohe704/hiperiom25/1034596.m3u8
 
 # ===== PANAMÁ =====
-#EXTINF:-1 tvg-name="Canal 1" tvg-group="Panamá" group-title="Panamá",Canal 1
+#EXTINF:-1 tvg-name="telemetro" tvg-group="Panamá" group-title="Panamá",telemetro
 http://181.78.121.15:8000/play/a001/index.m3u8
-#EXTINF:-1 tvg-name="Canal 2" tvg-group="Panamá" group-title="Panamá",Canal 2
+#EXTINF:-1 tvg-name="tvn" tvg-group="Panamá" group-title="Panamá",tvn
 http://181.78.121.15:8000/play/a00k/index.m3u8
-#EXTINF:-1 tvg-name="Canal 3" tvg-group="Panamá" group-title="Panamá",Canal 3
+#EXTINF:-1 tvg-name="tv max" tvg-group="Panamá" group-title="Panamá",tv max
 http://181.78.121.15:8000/play/a00i/index.m3u8
-#EXTINF:-1 tvg-name="Canal 4" tvg-group="Panamá" group-title="Panamá",Canal 4
+#EXTINF:-1 tvg-name="rpc channel" tvg-group="Panamá" group-title="Panamá",rpc Channel
 http://xui.ixtchel.site/rstvq/5uAtKcpah5/128.m3u8
-#EXTINF:-1 tvg-name="Canal 5" tvg-group="Panamá" group-title="Panamá",Canal 5
+#EXTINF:-1 tvg-name="mytv" tvg-group="Panamá" group-title="Panamá",mytv
 https://mitv.getstreamhosting.com:1936/live/live/source/index.m3u8?s=4e9a4e32d464078949a709ef
-#EXTINF:-1 tvg-name="Canal 6" tvg-group="Panamá" group-title="Panamá",Canal 6
+#EXTINF:-1 tvg-name="nextv" tvg-group="Panamá" group-title="Panamá",nextv
 https://movil.ejeserver.com/live/nextv.m3u8
 #EXTINF:-1 tvg-name="cine max" tvg-group="Panamá" group-title="Panamá",cine max
 http://181.225.96.100:8000/play/a05p/index.m3u8
