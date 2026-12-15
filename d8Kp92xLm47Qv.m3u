@@ -176,40 +176,52 @@ https://mitv.getstreamhosting.com:1936/live/live/source/index.m3u8?s=4e9a4e32d46
 #EXTINF:-1 tvg-name="Canal 6" tvg-group="Panamá" group-title="Panamá",Canal 6
 https://movil.ejeserver.com/live/nextv.m3u8
 
-# ===== PELÍCULAS Y SERIES =====
-#EXTINF:-1 tvg-name="Cinemax Channel" tvg-group="Películas y series" group-title="Películas y series",Cinemax Channel
+
+
+#EXTINF:-1 tvg-name="cine max" tvg-group="Panamá" group-title="Panamá",cine max
 http://181.225.96.100:8000/play/a05p/index.m3u8
-#EXTINF:-1 tvg-name="Cine Canal Channel" tvg-group="Películas y series" group-title="Películas y series",Cine Canal Channel
+
+#EXTINF:-1 tvg-name="cinecanal" tvg-group="Panamá" group-title="Panamá", cinecanal
 http://181.225.96.99:8000/play/a06y/index.m3u8
-#EXTINF:-1 tvg-name="Warner Channel" tvg-group="Películas y series" group-title="Películas y series",Warner Channel
+
+#EXTINF:-1 tvg-name="warner" tvg-group="Panamá" group-title="Panamá",warner
 http://181.225.96.99:8000/play/a071/index.m3u8
-#EXTINF:-1 tvg-name="Stark Channel" tvg-group="Películas y series" group-title="Películas y series",Stark Channel
+
+#EXTINF:-1 tvg-name="stark channel" tvg-group="Panamá" group-title="Panamá",stark channel
 http://181.225.96.100:8000/play/a077/index.m3u8
-#EXTINF:-1 tvg-name="FX Channel" tvg-group="Películas y series" group-title="Películas y series",FX Channel
+
+#EXTINF:-1 tvg-name="FX" tvg-group="Panamá" group-title="Panamá",FX
 http://181.225.96.99:8000/play/a076/index.m3u8
-#EXTINF:-1 tvg-name="Space Channel" tvg-group="Películas y series" group-title="Películas y series",Space Channel
+#EXTINF:-1 tvg-name="space channel" tvg-group="Panamá" group-title="Panamá", space channel
 http://181.225.96.99:8000/play/a074/index.m3u8
-#EXTINF:-1 tvg-name="Sony Channel" tvg-group="Películas y series" group-title="Películas y series",Sony Channel
+
+
+
+#EXTINF:-1 tvg-name="sony channel" tvg-group="Panamá" group-title="Panamá",sony channel
 http://181.225.96.99:8000/play/a070/index.m3u8
-#EXTINF:-1 tvg-name="TNT Channel" tvg-group="Películas y series" group-title="Películas y series",TNT Channel
+#EXTINF:-1 tvg-name="tnt channel" tvg-group="Panamá" group-title="Panamá",tnt channel
 http://181.225.96.99:8000/play/a06x/index.m3u8
-#EXTINF:-1 tvg-name="TNT Series" tvg-group="Películas y series" group-title="Películas y series",TNT Series
+
+#EXTINF:-1 tvg-name="tnt series" tvg-group="Panamá" group-title="Panamá",tnt series
 http://181.225.96.99:8000/play/a06c/index.m3u8
-#EXTINF:-1 tvg-name="Universal" tvg-group="Películas y series" group-title="Películas y series",Universal
+
+
+#EXTINF:-1 tvg-name="universal" tvg-group="Panamá" group-title="Panamá",universal
 http://181.225.96.99:8000/play/a066/index.m3u8
-#EXTINF:-1 tvg-name="Universal 2" tvg-group="Películas y series" group-title="Películas y series",Universal 2
+#EXTINF:-1 tvg-name="universal 2" tvg-group="Panamá" group-title="Panamá",universal 2
 http://181.225.96.99:8000/play/a07a/index.m3u8
-#EXTINF:-1 tvg-name="Studio Universal" tvg-group="Películas y series" group-title="Películas y series",Studio Universal
+
+#EXTINF:-1 tvg-name="studio universal" tvg-group="Panamá" group-title="Panamá",studio universal
 http://181.225.96.100:8000/play/a07a/index.m3u8
-#EXTINF:-1 tvg-name="Golden" tvg-group="Películas y series" group-title="Películas y series",Golden
+
+
+#EXTINF:-1 tvg-name="golden" tvg-group="Panamá" group-title="Panamá",golden
 http://181.225.96.99:8000/play/a07g/index.m3u8
-#EXTINF:-1 tvg-name="Golden 2" tvg-group="Películas y series" group-title="Películas y series",Golden 2
+#EXTINF:-1 tvg-name="golden 2" tvg-group="Panamá" group-title="Panamá",golden 2
 http://181.225.96.99:8000/play/a07m/index.m3u8
 
 
 
 
 
-#EXTM3U
-#EXTINF:-1 group-title="Peliculas y Series",Cinemax Channel
-http://181.225.96.100:8000/play/a05p/index.m3u8
+
