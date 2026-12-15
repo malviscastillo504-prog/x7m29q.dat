@@ -29,16 +29,6 @@ http://181.119.177.253:8000/play/a0dz/index.m3u8
 http://186.33.1.71:8000/play/a03u/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sky_Sport_1_DE_Logo_2020.svg/960px-Sky_Sport_1_DE_Logo_2020.svg.png" tvg-group="Deportes" group-title="Deportes",Sky Sports LaLiga [Opc.5]
 http://186.148.184.22:8000/play/a0i6/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" tvg-group="Deportes" group-title="Deportes",DSports [Opc. 1]
-http://190.117.20.37:8000/play/a08d/index.m3u
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" tvg-group="Deportes" group-title="Deportes",DSports [Opc. 2]
-http://181.224.255.210:8001/play/a0s8/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" tvg-group="Deportes" group-title="Deportes",DSports [Opc. 3]
-http://45.186.254.75:8000/play/a0en/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" tvg-group="Deportes" group-title="Deportes",DSports 2
-http://201.240.104.137:8000/play/dtv2/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" tvg-group="Deportes" group-title="Deportes",DSports +
-http://201.240.104.137:8000/play/dtvmas/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" tvg-group="Deportes" group-title="Deportes",TUDN [Opc.1]
 http://181.119.177.253:8000/play/a0ds/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" tvg-group="Deportes" group-title="Deportes",TUDN [Opc.2]
