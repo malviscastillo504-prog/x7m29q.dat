@@ -210,5 +210,6 @@ http://181.225.96.99:8000/play/a07m/index.m3u8
 
 
 
+#EXTM3U
 #EXTINF:-1 group-title="Peliculas y Series",Cinemax Channel
 http://181.225.96.100:8000/play/a05p/index.m3u8
