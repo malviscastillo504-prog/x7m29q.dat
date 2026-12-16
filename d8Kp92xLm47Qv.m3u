@@ -124,11 +124,11 @@ http://45.188.229.33:8000/play/a1dh/index.m3u8
 
 # ===== DEPORTES 2 =====
 #EXTINF:-1 tvg-group="Deportes 2" group-title="Deportes 2",ESPN XD 1
-http://187.245.231.226:8000/play/a0o6/index.m3u8
+http://p2premium.club:80/live/1f1e913968c6/1f1e913968c/360994.ts
 #EXTINF:-1 tvg-group="Deportes 2" group-title="Deportes 2",ESPN XD 2
-http://38.211.118.56:50002/play/a0fa/index.m3u
+http://p2premium.club:80/live/1f1e913968c6/1f1e913968c/360993.ts
 #EXTINF:-1 tvg-group="Deportes 2" group-title="Deportes 2",ESPN XD 3
-http://187.245.231.226:8000/play/a0tf/index.m3u8
+http://p2premium.club:80/live/1f1e913968c6/1f1e913968c/566646.ts
 #EXTINF:-1 tvg-group="Deportes 2" group-title="Deportes 2",Sports 1
 http://181.225.96.99:8000/play/a06g/index.m3u8
 #EXTINF:-1 tvg-group="Deportes 2" group-title="Deportes 2",Sports 2
