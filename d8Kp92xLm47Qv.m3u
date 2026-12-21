@@ -169,6 +169,8 @@ http://weibplus.is:80/live/PabloJuli%C3%A1n/dsvYxAuCbg/591986.ts
 
 #EXTINF:-1 tvg-group="Deportes 2" group-title="Deportes 2",RD 1
 http://weibplus.is:80/live/PabloJuli%C3%A1n/dsvYxAuCbg/69547.ts
+#EXTINF:-1 tvg-group="Deportes 2" group-title="Deportes 2",RX
+http://weibplus.is:80/live/PabloJuli%C3%A1n/dsvYxAuCbg/417198.ts
 
 # ===== PANAMÁ =====
 #EXTINF:-1 tvg-name="telemetro" tvg-group="Panamá" group-title="Panamá",telemetro
