@@ -167,8 +167,8 @@ http://weibplus.is:80/live/PabloJuli%C3%A1n/dsvYxAuCbg/591980.ts
 http://weibplus.is:80/live/PabloJuli%C3%A1n/dsvYxAuCbg/591986.ts
 #EXTINF:-1 tvg-group="Deportes 2" group-title="Deportes 2",PL
 http://weibplus.is:80/live/PabloJuli%C3%A1n/dsvYxAuCbg/772282.ts
-
-
+#EXTINF:-1 tvg-group="Deportes 2" group-title="Deportes 2",FD
+https://deportes.ksdjugfssddeports.com/latam/37/index.m3u8?token=06bf553f71f727940210b5580a82db56d423534f-3ff25d7441a7e2e32db6254fa5d309fa-1798026060-1798015260
 #EXTINF:-1 tvg-group="Deportes 2" group-title="Deportes 2",RD 1
 http://weibplus.is:80/live/PabloJuli%C3%A1n/dsvYxAuCbg/69547.ts
 #EXTINF:-1 tvg-group="Deportes 2" group-title="Deportes 2",RX
