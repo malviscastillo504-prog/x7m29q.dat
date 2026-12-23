@@ -189,7 +189,7 @@ https://mitv.getstreamhosting.com:1936/live/live/source/index.m3u8?s=4e9a4e32d46
 https://movil.ejeserver.com/live/nextv.m3u8
 #EXTINF:-1 tvg-name="cine max" tvg-group="Panamá" group-title="Panamá",cine max
 http://181.225.96.100:8000/play/a05p/index.m3u8
-#EXTINF:-1 tvg-name="cine max" tvg-group="Panamá" group-title="Panamá",cine max
+#EXTINF:-1 tvg-name="cine max 2" tvg-group="Panamá" group-title="Panamá",cine max 2
 http://weibplus.is:80/MarcoCorona/dcad8392f85/46112
 #EXTINF:-1 tvg-name="cinecanal" tvg-group="Panamá" group-title="Panamá", cinecanal
 http://181.225.96.99:8000/play/a06y/index.m3u8
